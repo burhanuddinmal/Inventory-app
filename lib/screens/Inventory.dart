@@ -18,7 +18,7 @@ class _InventoryPageState extends State<InventoryPage> {
 
   String gsm = "120";
   String shade = "N";
-  String mill = "JK Paper";
+  String mill = "JK Paper"; 
   String status = "Half";
 
   List<Map<String, dynamic>> inventory = [];
