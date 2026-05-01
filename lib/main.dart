@@ -1,22 +1,17 @@
 import 'package:flutter/material.dart';
-import 'screens/Welcome_page.dart';
+import 'home_screen.dart';
 
 void main() {
-  runApp(const InventoryApp());
+  runApp(const MyApp());
 }
 
-class InventoryApp extends StatelessWidget {
-  const InventoryApp({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: "Safe Box Inventory",
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
-      home: const WelcomePage(),
+    return const MaterialApp(
+      home: HomeScreen(),
     );
   }
 }
